@@ -1,0 +1,54 @@
+# ===========================================
+# WordWell API - Git Ignore
+# ===========================================
+
+# Compiled class files
+target/
+*.class
+
+# Log files
+*.log
+logs/
+
+# IDE files
+.idea/
+*.iml
+*.ipr
+*.iws
+.project
+.classpath
+.settings/
+.vscode/
+*.swp
+*.swo
+
+# Maven
+.mvn/
+mvnw
+mvnw.cmd
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Environment files
+.env
+.env.local
+.env.*.local
+
+# Application specific
+application-local.yml
+application-local.properties
+
+# Build artifacts
+build/
+out/
+dist/
+
+# Test output
+test-output/
+surefire-reports/
+
+# Coverage reports
+coverage/
+*.exec
