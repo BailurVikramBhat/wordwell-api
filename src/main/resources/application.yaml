@@ -8,14 +8,6 @@ spring:
   
   profiles:
     active: ${SPRING_PROFILES_ACTIVE:dev}
-  
-  # Jackson JSON Configuration
-  jackson:
-    serialization:
-      write-dates-as-timestamps: false
-    deserialization:
-      fail-on-unknown-properties: false
-    default-property-inclusion: non_null
 
 # Server Configuration
 server:
